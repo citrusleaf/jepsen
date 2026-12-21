@@ -163,14 +163,13 @@
     (c/su
       ; Packages!
       (install [:apt-transport-https
-                :libzip4
                 :wget
                 :curl
                 :vim
                 :man-db
                 :faketime
                 :netcat-openbsd
-                :ntpdate
+                :ntpsec-ntpdate
                 :unzip
                 :iptables
                 :psmisc
